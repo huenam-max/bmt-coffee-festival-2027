@@ -1,0 +1,26 @@
+{
+  "name": "BMT Coffee Fest 2027 – Robusta Capital Guide",
+  "short_name": "BMT Coffee 2027",
+  "description": "Cẩm nang Du lịch & Sự kiện Lễ hội Cà phê Buôn Ma Thuột lần thứ 10 năm 2027 - Tác giả: Phan Đức Huế Nam",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FDF8F5",
+  "theme_color": "#4E2A1E",
+  "orientation": "portrait-primary",
+  "lang": "vi",
+  "categories": ["travel", "navigation", "lifestyle", "food"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

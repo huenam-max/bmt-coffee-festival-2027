@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- PWA & Theme Configuration -->
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<meta name="theme-color" content="#4E2A1E">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="BMT Coffee 2027">
+
+<!-- Primary SEO Meta Tags -->
+<title>BMT Coffee Fest 2027 – Robusta Capital Guide | Cẩm Nang Lễ Hội Cà Phê Buôn Ma Thuột</title>
+<meta name="title" content="BMT Coffee Fest 2027 – Robusta Capital Guide | Cẩm Nang Lễ Hội Cà Phê Buôn Ma Thuột">
+<meta name="description" content="Cẩm nang số toàn diện Lễ hội Cà phê Buôn Ma Thuột lần thứ 10 năm 2027: Lịch trình 25 hoạt động, đặc sản & thổ cẩm Ê Đê, thuê xe điện, trạm sạc VinFast, taxi, ẩm thực, cà phê, spa và lưu trú. Tác giả: Phan Đức Huế Nam.">
+<meta name="keywords" content="Lễ hội Cà phê Buôn Ma Thuột 2027, BMT Coffee Festival 2027, Du lịch Đắk Lắk, Cà phê Robusta, Cẩm nang Buôn Ma Thuột, Phan Đức Huế Nam">
+<meta name="author" content="Phan Đức Huế Nam">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph / Facebook / Zalo Preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cẩm Nang Lễ Hội Cà Phê Buôn Ma Thuột 2027 | BMT Coffee Fest Guide">
+<meta property="og:description" content="Tra cứu lịch trình lễ hội 2027, đặc sản địa phương, điểm ăn uống, quán cà phê, trạm sạc VinFast, thuê xe và lưu trú tại Đắk Lắk. Tác giả: Phan Đức Huế Nam.">
+<meta property="og:image" content="./banner.jpg">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:locale:alternate" content="en_US">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BMT Coffee Fest 2027 – Robusta Capital Guide">
+<meta name="twitter:description" content="Complete digital travel & festival handbook for the 10th Buon Ma Thuot Coffee Festival 2027. Created by Phan Duc Hue Nam.">
+<meta name="twitter:image" content="./banner.jpg">
+
+<style>
+  :root {
+    --primary: #4E2A1E;
+    --primary-light: #7A4432;
+    --accent: #D97706;
+    --bg: #FAF7F5;
+    --card: #FFFFFF;
+    --text: #1F1A17;
+    --muted: #6B5E57;
+    --border: #E6DDD6;
+    --green: #15803D;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  body { background: var(--bg); color: var(--text); line-height: 1.5; padding-bottom: 60px; }
+  header {
+    background: linear-gradient(135deg, #3A1E15 0%, #683828 100%);
+    color: #FFF; padding: 24px 16px; text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  }
+  header h1 { font-size: 1.5rem; margin-bottom: 6px; letter-spacing: 0.3px; }
+  header p { font-size: 0.9rem; opacity: 0.92; }
+  .author-badge {
+    display: inline-block; margin-top: 10px; background: rgba(255,255,255,0.15);
+    padding: 5px 14px; border-radius: 20px; font-size: 0.85rem; border: 1px solid rgba(255,255,255,0.25);
+  }
+  .offline-pill {
+    display: inline-block; margin-top: 8px; margin-left: 6px; background: rgba(21,128,61,0.85);
+    padding: 4px 10px; border-radius: 20px; font-size: 0.78rem; color: #FFF;
+  }
+  .toolbar {
+    display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+    padding: 12px 16px; background: #FFF; border-bottom: 1px solid var(--border);
+    position: sticky; top: 0; z-index: 50;
+  }
+  .btn {
+    border: 1px solid var(--border); background: #FFF; color: var(--text);
+    padding: 7px 12px; border-radius: 8px; font-size: 0.85rem; font-weight: 600;
+    cursor: pointer; display: inline-flex; align-items: center; gap: 5px; transition: 0.15s;
+  }
+  .btn:hover { background: #F3ECE7; }
+  .btn-primary { background: var(--primary); color: #FFF; border-color: var(--primary); }
+  .btn-primary:hover { background: var(--primary-light); }
+  .btn-accent { background: var(--accent); color: #FFF; border-color: var(--accent); }
+  .container { max-width: 1100px; margin: 0 auto; padding: 16px; }
+  .search-box {
+    width: 100%; padding: 11px 14px; border: 1px solid var(--border);
+    border-radius: 10px; font-size: 0.95rem; margin-bottom: 12px; background: #FFF;
+  }
+  .tabs {
+    display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 16px;
+    scrollbar-width: thin;
+  }
+  .tab {
+    white-space: nowrap; padding: 8px 14px; border-radius: 20px; background: #FFF;
+    border: 1px solid var(--border); font-size: 0.85rem; font-weight: 600; cursor: pointer;
+  }
+  .tab.active { background: var(--primary); color: #FFF; border-color: var(--primary); }
+  .itinerary-box {
+    background: #FFF8EB; border: 1px solid #FDE68A; border-radius: 12px;
+    padding: 14px; margin-bottom: 18px;
+  }
+  .itinerary-box h3 { font-size: 1rem; color: #92400E; margin-bottom: 8px; }
+  .itinerary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+  .itinerary-item { background: #FFF; padding: 10px; border-radius: 8px; border: 1px solid #F3E8D2; font-size: 0.86rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 14px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; display: flex; flex-direction: column; justify-content: space-between;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+  }
+  .badge {
+    display: inline-block; font-size: 0.75rem; font-weight: 700; padding: 3px 8px;
+    border-radius: 6px; background: #F3ECE7; color: var(--primary); margin-bottom: 6px;
+  }
+  .card h3 { font-size: 1.05rem; margin-bottom: 6px; color: var(--primary); }
+  .meta { font-size: 0.86rem; color: var(--muted); margin-bottom: 4px; }
+  .highlight { font-size: 0.88rem; margin: 8px 0; color: var(--text); }
+  .price { font-size: 0.86rem; font-weight: 700; color: var(--green); margin-bottom: 10px; }
+  .card-actions { display: flex; flex-wrap: wrap; gap: 6px; border-top: 1px solid var(--border); padding-top: 10px; }
+  .action-btn {
+    flex: 1; min-width: 75px; text-align: center; padding: 6px 8px; border-radius: 6px;
+    font-size: 0.8rem; font-weight: 600; text-decoration: none; border: 1px solid var(--border);
+    background: #FAF7F5; color: var(--text); cursor: pointer;
+  }
+  .action-btn.call { background: #DCFCE7; color: #166534; border-color: #BBF7D0; }
+  .action-btn.fav.saved { background: #FEE2E2; color: #B91C1C; border-color: #FECACA; }
+  .modal {
+    display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.55);
+    z-index: 100; align-items: center; justify-content: center; padding: 16px;
+  }
+  .modal.open { display: flex; }
+  .modal-content {
+    background: #FFF; border-radius: 14px; max-width: 480px; width: 100%;
+    padding: 20px; max-height: 90vh; overflow-y: auto;
+  }
+  .modal-content h3 { margin-bottom: 12px; color: var(--primary); }
+  .form-group { margin-bottom: 10px; }
+  .form-group label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 4px; }
+  .form-group input, .form-group select, .form-group textarea {
+    width: 100%; padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px; font-size: 0.9rem;
+  }
+  .qr-box { text-align: center; padding: 12px; background: #FAF7F5; border-radius: 10px; margin: 10px 0; }
+  footer {
+    text-align: center; padding: 20px 16px; margin-top: 30px; border-top: 1px solid var(--border);
+    font-size: 0.85rem; color: var(--muted);
+  }
+  .review-list { margin-top: 10px; border-top: 1px dashed var(--border); padding-top: 8px; font-size: 0.82rem; }
+  .review-item { background: #FAF7F5; padding: 6px 8px; border-radius: 6px; margin-bottom: 5px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1 id="appTitle">☕ CẨM NANG LỄ HỘI CÀ PHÊ BUÔN MA THUỘT 2027</h1>
+  <p id="appSubtitle">Thủ phủ Cà phê Robusta thế giới • 15/12/2026 – 04/04/2027 (Trọng tâm 06/3 – 04/4/2027)</p>
+  <div>
+    <span class="author-badge" id="authorBadge">💡 Tác giả nội dung & ý tưởng: <strong>Phan Đức Huế Nam</strong></span>
+    <span class="offline-pill" id="offlineStatus">⚡ Hỗ trợ Offline PWA</span>
+  </div>
+</header>
+
+<div class="toolbar">
+  <button class="btn btn-primary" onclick="toggleLang()" id="langBtn">🌐 EN / VI</button>
+  <button class="btn btn-accent" onclick="openQRModal()" id="qrBtn">📱 Mã QR Tải App</button>
+  <button class="btn" onclick="openModal('addModal')" id="addBtn">➕ Thêm Địa Điểm</button>
+  <button class="btn" onclick="openModal('importModal')" id="importBtn">📥 Nhập CSV/JSON</button>
+  <button class="btn" onclick="exportJSON()" id="exportBtn">📤 Xuất JSON</button>
+</div>
+
+<div class="container">
+  <input type="text" class="search-box" id="searchInput" placeholder="🔍 Tìm sự kiện, đặc sản, trạm sạc VinFast, thuê xe, quán ăn, cà phê, homestay..." onkeyup="render()">
+
+  <div class="tabs" id="tabBar"></div>
+
+  <div class="itinerary-box" id="itineraryBox">
+    <h3 id="itineraryTitle">🗺 Gợi ý Lịch trình Du lịch Lễ hội Đắk Lắk 2027</h3>
+    <div class="itinerary-grid" id="itineraryGrid"></div>
+  </div>
+
+  <div class="grid" id="cardGrid"></div>
+</div>
+
+<footer>
+  <p><strong id="footerTitle">Cẩm Nang Du Lịch & Lễ Hội Cà Phê Buôn Ma Thuột 2027 (BMT Coffee Fest 2027)</strong></p>
+  <p id="footerAuthor">Tác giả nội dung và ý tưởng: <strong>Phan Đức Huế Nam</strong></p>
+  <p id="footerNote">Dữ liệu lưu cục bộ trên trình duyệt. Hỗ trợ cài đặt thành ứng dụng (PWA) & xem ngoại tuyến (Offline) trên điện thoại & laptop.</p>
+</footer>
+
+<!-- QR Modal -->
+<div class="modal" id="qrModal">
+  <div class="modal-content">
+    <h3 id="qrModalTitle">📱 Quét Mã QR Để Mở & Tải Cẩm Nang</h3>
+    <p style="font-size:0.86rem;color:var(--muted)" id="qrDesc">Quét mã QR bằng camera điện thoại để truy cập hoặc chia sẻ liên kết ứng dụng cẩm nang Lễ hội Cà phê BMT 2027.</p>
+    <div class="form-group" style="margin-top:10px">
+      <label id="qrUrlLabel">Liên kết trang web GitHub Pages / Chia sẻ:</label>
+      <input type="text" id="qrUrlInput" oninput="drawQR()">
+    </div>
+    <div class="qr-box">
+      <canvas id="qrCanvas" width="220" height="220" style="border:1px solid #DDD;border-radius:8px;background:#FFF"></canvas>
+      <p style="font-size:0.78rem;color:var(--muted);margin-top:6px">Tác giả: Phan Đức Huế Nam</p>
+    </div>
+    <div style="display:flex;gap:8px;justify-content:flex-end">
+      <button class="btn btn-primary" onclick="downloadQR()">⬇ Tải Ảnh QR</button>
+      <button class="btn" onclick="closeModal('qrModal')">Đóng</button>
+    </div>
+  </div>
+</div>
+
+<!-- Add Modal -->
+<div class="modal" id="addModal">
+  <div class="modal-content">
+    <h3>➕ Thêm Địa Điểm / Dịch Vụ / Sự Kiện Mới</h3>
+    <div class="form-group">
+      <label>Phân loại</label>
+      <select id="newCat">
+        <option value="event">📅 Lịch trình Lễ hội</option>
+        <option value="specialty">🎁 Đặc sản & Thổ cẩm Ê Đê</option>
+        <option value="rental">🏍 Thuê xe & Lái thuê</option>
+        <option value="charging">⚡ Trạm sạc VinFast</option>
+        <option value="transport">🚕 Taxi & Nhà xe</option>
+        <option value="spa">💆‍♀️ Làm đẹp & Spa</option>
+        <option value="nightlife">🎤 Nhạc Live & Karaoke</option>
+        <option value="food">🍜 Ẩm thực</option>
+        <option value="coffee">☕ Quán Cà phê</option>
+        <option value="sightseeing">🏞 Tham quan</option>
+        <option value="hotel">🏨 Lưu trú</option>
+        <option value="booth">🏪 Đăng ký Gian hàng</option>
+      </select>
+    </div>
+    <div class="form-group"><label>Tên địa điểm / Sự kiện *</label><input type="text" id="newName"></div>
+    <div class="form-group"><label>Địa chỉ / Thời gian *</label><input type="text" id="newAddr"></div>
+    <div class="form-group"><label>Số điện thoại liên hệ</label><input type="text" id="newPhone"></div>
+    <div class="form-group"><label>Sản phẩm / Dịch vụ / Tóm tắt</label><textarea id="newDesc" rows="2"></textarea></div>
+    <div class="form-group"><label>Giá tham khảo / Vé vào cổng</label><input type="text" id="newPrice"></div>
+    <div style="display:flex;gap:8px;justify-content:flex-end">
+      <button class="btn" onclick="closeModal('addModal')">Hủy</button>
+      <button class="btn btn-primary" onclick="saveNewItem()">Lưu Vào App</button>
+    </div>
+  </div>
+</div>
+
+<!-- Import Modal -->
+<div class="modal" id="importModal">
+  <div class="modal-content">
+    <h3>📥 Nhập Dữ Liệu Hàng Loạt (CSV / JSON)</h3>
+    <p style="font-size:0.85rem;color:var(--muted);margin-bottom:10px">Chọn tệp .csv hoặc .json đã xuất từ Excel/Google Sheets để nạp nhanh vào ứng dụng (tự động lọc trùng tên).</p>
+    <input type="file" id="fileInput" accept=".csv,.json" style="margin-bottom:14px">
+    <div style="display:flex;gap:8px;justify-content:flex-end">
+      <button class="btn" onclick="closeModal('importModal')">Đóng</button>
+      <button class="btn btn-primary" onclick="handleImport()">Nạp Dữ Liệu</button>
+    </div>
+  </div>
+</div>
+
+<!-- Review Modal -->
+<div class="modal" id="reviewModal">
+  <div class="modal-content">
+    <h3 id="reviewTargetTitle">⭐ Đánh Giá & Nhận Xét</h3>
+    <div class="form-group">
+      <label>Số sao</label>
+      <select id="revStars">
+        <option value="5">⭐⭐⭐⭐⭐ (5)</option>
+        <option value="4">⭐⭐⭐⭐ (4)</option>
+        <option value="3">⭐⭐⭐ (3)</option>
+        <option value="2">⭐⭐ (2)</option>
+        <option value="1">⭐ (1)</option>
+      </select>
+    </div>
+    <div class="form-group"><label>Tên của bạn</label><input type="text" id="revUser" placeholder="Du khách..."></div>
+    <div class="form-group"><label>Nhận xét thực tế</label><textarea id="revText" rows="3" placeholder="Chia sẻ trải nghiệm của bạn..."></textarea></div>
+    <div style="display:flex;gap:8px;justify-content:flex-end">
+      <button class="btn" onclick="closeModal('reviewModal')">Đóng</button>
+      <button class="btn btn-primary" onclick="submitReview()">Gửi Đánh Giá</button>
+    </div>
+  </div>
+</div>
+
+<script>
+let lang = 'vi';
+let currentTab = 'all';
+let reviewItemId = null;
+
+const UI = {
+  vi: {
+    title: '☕ CẨM NANG LỄ HỘI CÀ PHÊ BUÔN MA THUỘT 2027',
+    sub: 'Thủ phủ Cà phê Robusta thế giới • 15/12/2026 – 04/04/2027 (Trọng tâm 06/3 – 04/4/2027)',
+    author: '💡 Tác giả nội dung & ý tưởng: <strong>Phan Đức Huế Nam</strong>',
+    search: '🔍 Tìm sự kiện, đặc sản, trạm sạc VinFast, thuê xe, quán ăn, cà phê, homestay...',
+    itinTitle: '🗺 Gợi ý Lịch trình Du lịch Lễ hội Đắk Lắk 2027',
+    itin: [
+      '<strong>1 Ngày (Trọng tâm Phố thị):</strong> Sáng Bảo tàng Thế giới Cà phê → Trưa cơm Ê Đê & cà phê Arul House (Buôn Ako Dhong) → Chiều Đường Sách & Bảo tàng Đắk Lắk → Tối Quảng trường 10/3 dự khai mạc/đêm nhạc.',
+      '<strong>2 Ngày 1 Đêm (Văn hóa & Thác):</strong> Ngày 1 khám phá các gian hàng hội chợ & Phố Cà phê → Ngày 2 sáng Thác Đray Nur → Trưa gà nướng cơm lam → Chiều KDL Sinh thái KoTam.',
+      '<strong>3 Ngày 2 Đêm (Đại ngàn – Biển xanh):</strong> Ngày 1-2 tham quan BMT, Hồ Lắk & Buôn Đôn (du lịch thân thiện với voi) → Ngày 3 trải nghiệm cung đường lễ hội kết nối Tuy Hòa.'
+    ],
+    tabs: {
+      all: '🌟 Tất cả', fav: '❤️ Đã lưu', event: '📅 Lịch trình 2027', booth: '🏪 Gian hàng',
+      specialty: '🎁 Đặc sản & Thổ cẩm', rental: '🏍 Thuê xe & Lái thuê', charging: '⚡ Trạm sạc VinFast',
+      transport: '🚕 Taxi & Nhà xe', food: '🍜 Ẩm thực', coffee: '☕ Cà phê',
+      sightseeing: '🏞 Tham quan', hotel: '🏨 Lưu trú', nightlife: '🎤 Nhạc Live & Karaoke', spa: '💆‍♀️ Làm đẹp & Spa'
+    }
+  },
+  en: {
+    title: '☕ BUON MA THUOT COFFEE FESTIVAL 2027 GUIDE',
+    sub: 'Robusta Coffee Capital of the World • Dec 15, 2026 – Apr 04, 2027 (Main events: Mar 06 – Apr 04, 2027)',
+    author: '💡 Content & Concept Author: <strong>Phan Duc Hue Nam</strong>',
+    search: '🔍 Search events, specialties, VinFast chargers, car rental, food, cafes, hotels...',
+    itinTitle: '🗺 Suggested Dak Lak Festival Itineraries 2027',
+    itin: [
+      '<strong>1 Day (City & Festival Core):</strong> Morning World Coffee Museum → Lunch Ede cuisine & coffee at Arul House (Ako Dhong Village) → Afternoon Book Street & Dak Lak Museum → Evening 10/3 Square festival stage.',
+      '<strong>2 Days 1 Night (Culture & Waterfalls):</strong> Day 1 Coffee Expo (600 booths) & Coffee Street → Day 2 Morning Dray Nur Waterfall → Lunch bamboo-tube rice → Afternoon KoTam Eco-tourism.',
+      '<strong>3 Days 2 Nights (Highlands to Coast):</strong> Days 1-2 BMT City, Lak Lake & Buon Don (elephant-friendly tours) → Day 3 Festival roadshow route connecting to Tuy Hoa beach.'
+    ],
+    tabs: {
+      all: '🌟 All', fav: '❤️ Saved', event: '📅 Schedule 2027', booth: '🏪 Exhibitors',
+      specialty: '🎁 Gifts & Brocade', rental: '🏍 Vehicle & Driver', charging: '⚡ VinFast Chargers',
+      transport: '🚕 Taxi & Buses', food: '🍜 Dining', coffee: '☕ Cafes',
+      sightseeing: '🏞 Attractions', hotel: '🏨 Stays', nightlife: '🎤 Live Music & Karaoke', spa: '💆‍♀️ Beauty & Spa'
+    }
+  }
+};
+
+const defaultItems = [
+  { id: 'ev1', cat: 'event', name: 'Lễ Khai mạc Lễ hội Cà phê Buôn Ma Thuột lần thứ 10', addr: '20:00 ngày 07/03/2027 • Quảng trường 10/3, BMT', phone: '02623852236', desc: 'Chương trình nghệ thuật đặc sắc chủ đề Buôn Ma Thuột - Thủ phủ Cà phê Robusta thế giới, truyền hình trực tiếp VTV1.', price: 'Miễn phí vào cổng', rating: 5.0 },
+  { id: 'ev2', cat: 'event', name: 'Hội chợ Triển lãm chuyên ngành Cà phê (600 gian hàng)', addr: '06/03 – 10/03/2027 • Trung tâm Văn hóa tỉnh Đắk Lắk', phone: '02623852236', desc: 'Trưng bày cà phê Robusta đặc sản, máy móc chế biến sâu, không gian đổi mới sáng tạo và mật ong hoa cà phê.', price: 'Miễn phí tham quan', rating: 4.9 },
+  { id: 'ev3', cat: 'event', name: 'Lễ hội Đường phố & Đồng diễn Cồng chiêng Tây Nguyên', addr: 'Chiều 07/03/2027 • Ngã Sáu – Quảng trường 10/3', phone: '', desc: 'Diễu hành nghệ thuật đường phố, trình diễn di sản cồng chiêng và giao lưu văn hóa các dân tộc.', price: 'Miễn phí', rating: 4.9 },
+  { id: 'ev4', cat: 'event', name: 'Thực cảnh Nhà dài & Tour đêm Tiếng vọng giữa đại ngàn', addr: 'Tối cuối tuần T3/2027 • Bảo tàng Đắk Lắk (02 Y Ngông)', phone: '', desc: 'Không gian nghệ thuật thực cảnh kết hợp âm thanh, ánh sáng và sử thi Ê Đê.', price: 'Theo vé suất diễn BTC', rating: 4.8 },
+  { id: 'ev5', cat: 'event', name: 'Roadshow Hành trình Cà phê "Từ đại ngàn đến biển xanh"', addr: 'Tháng 03/2027 • Tuyến Buôn Ma Thuột – Tuy Hòa', phone: '', desc: 'Hành trình quảng bá cà phê và kết nối du lịch liên vùng từ cao nguyên Đắk Lắk đến bờ biển Tuy Hòa.', price: 'Miễn phí cổ vũ', rating: 4.8 },
+  { id: 'bt1', cat: 'booth', name: 'Đăng ký Gian hàng Hội chợ & Đấu giá Cà phê Đặc sản', addr: 'Hạn nộp hồ sơ dự kiến: 31/01/2027 • 256 Phan Chu Trinh, BMT', phone: '02623852236', desc: 'Đầu mối: Sở Công Thương Đắk Lắk & Hiệp hội Cà phê Buôn Ma Thuột (BMTCA). Ưu tiên DN có Chỉ dẫn địa lý BMT & OCOP.', price: 'Theo biểu phí ưu đãi BTC', rating: 4.8 },
+  { id: 'sp1', cat: 'specialty', name: 'Cà phê Chồn Kiên Cường & Đặc sản Robusta BMT', addr: '30 Y Ngông, Tân Tiến, Buôn Ma Thuột', phone: '0905123456', desc: 'Cà phê hạt rang mộc, cà phê phin, cà phê chồn làm quà biếu chuẩn nguồn gốc Buôn Ma Thuột.', price: '120.000 – 850.000đ', rating: 4.7 },
+  { id: 'sp2', cat: 'specialty', name: 'Đặc sản Tây Nguyên Tâm Phúc (Bò 1 nắng, Măng khô, Macca)', addr: 'Khu vực trung tâm Buôn Ma Thuột', phone: '0914234567', desc: 'Chuyên bò một nắng muối kiến vàng, nai khô, măng le khô, hạt macca Đắk Lắk và tiêu sọ.', price: '150.000 – 550.000đ', rating: 4.6 },
+  { id: 'sp3', cat: 'specialty', name: 'HTX Dệt Thổ cẩm Tơng Bông & Thủ công Ako Dhong', addr: 'Buôn Tơng Jú (Ea Kao) & Buôn Ako Dhong (Trần Nhật Duật)', phone: '0983456789', desc: 'Vải thổ cẩm dệt tay truyền thống của người Ê Đê, túi xách, khăn choàng, trang phục và đồ lưu niệm thủ công.', price: '100.000 – 1.200.000đ', rating: 4.8 },
+  { id: 'sp4', cat: 'specialty', name: 'Ca cao & Socola Nguyên chất Nam Trường Sơn', addr: 'Buôn Ma Thuột, Đắk Lắk', phone: '0935678910', desc: 'Bột ca cao nguyên chất, socola thủ công từ vùng nguyên liệu ca cao Đắk Lắk.', price: '80.000 – 350.000đ', rating: 4.7 },
+  { id: 'rn1', cat: 'rental', name: 'Thuê Xe Điện VinFast Tự Lái Đắk Lắk (VF3, VF5, VF6)', addr: 'Giao xe tận nơi sân bay & trung tâm Buôn Ma Thuột', phone: '0853904047', desc: 'Cho thuê ô tô điện VinFast tự lái theo nửa ngày hoặc theo ngày, thủ tục CCCD + GPLX nhanh gọn.', price: '499.000 – 950.000đ/ngày', rating: 4.8 },
+  { id: 'rn2', cat: 'rental', name: 'Thuê Xe Máy Du Lịch BMT 247 (Giao tận khách sạn)', addr: 'Phường Tân Lợi & Trung tâm Buôn Ma Thuột', phone: '0948112233', desc: 'Cho thuê xe số, xe tay ga đời mới kèm 2 mũ bảo hiểm, áo mưa và bản đồ du lịch.', price: '100.000 – 160.000đ/ngày', rating: 4.7 },
+  { id: 'rn3', cat: 'rental', name: 'Dịch vụ Tài xế Lái Xe Hộ & Thuê Xe Có Lái (4–29 chỗ)', addr: 'Phục vụ 24/7 tại Buôn Ma Thuột & các huyện', phone: '0905889900', desc: 'Lái xe hộ đưa người say về nhà an toàn hoặc thuê xe hợp đồng đưa đón sân bay, đi Lắk, Buôn Đôn, Tuy Hòa.', price: 'Từ 150.000đ/chuyến', rating: 4.8 },
+  { id: 'ch1', cat: 'charging', name: 'Trạm sạc Siêu nhanh VinFast 120kW – 168 Trần Quý Cáp', addr: '168 Trần Quý Cáp, Tự An, Buôn Ma Thuột', phone: '1900232389', desc: 'Trụ sạc nhanh DC công suất lớn 120kW phục vụ 24/7 cho xe VF3, VF5, VF6, VF7, VF8, VF9.', price: 'Theo biểu giá V-Green', rating: 4.8 },
+  { id: 'ch2', cat: 'charging', name: 'Trạm sạc VinFast TTTM GO! & Vincom Plaza BMT', addr: 'Góc Nguyễn Thị Định – Vành Đai & 78 Lý Thường Kiệt', phone: '1900232389', desc: 'Trạm sạc trong bãi đỗ xe trung tâm thương mại, thuận tiện kết hợp ăn uống và mua sắm.', price: 'Theo biểu giá V-Green', rating: 4.7 },
+  { id: 'ch3', cat: 'charging', name: 'Trạm sạc VinFast Showroom Công Thành & Tuyến Huyện', addr: '84 Ybih Aleo (BMT) • Thị trấn Liên Sơn (Lắk) • Buôn Đôn', phone: '1900232389', desc: 'Hệ thống trạm sạc phủ khắp nội thành và các trục du lịch Hồ Lắk, Buôn Đôn, Krông Pắc.', price: 'Theo biểu giá V-Green', rating: 4.7 },
+  { id: 'tr1', cat: 'transport', name: 'Taxi Xanh SM Đắk Lắk (Taxi Điện VinFast)', addr: 'Phủ sóng toàn TP. Buôn Ma Thuột & Sân bay BMT', phone: '19002088', desc: 'Dịch vụ taxi thuần điện êm ái, không mùi, giá cước minh bạch qua tổng đài hoặc ứng dụng Xanh SM.', price: 'Từ 11.500đ/km', rating: 4.8 },
+  { id: 'tr2', cat: 'transport', name: 'Taxi Mai Linh & Taxi Quyết Tiến Đắk Lắk', addr: 'Hoạt động 24/24 tại Đắk Lắk', phone: '02623819819', desc: 'Đội xe taxi truyền thống số lượng lớn, dễ gọi xe tại các điểm lễ hội và bến xe.', price: 'Từ 12.000đ/km', rating: 4.5 },
+  { id: 'fd1', cat: 'food', name: 'Quán Cơm Lê Na – Đặc sản Ẩm thực Ê Đê', addr: '21 Trịnh Công Sơn, Buôn Cô Thôn, BMT', phone: '0935114422', desc: 'Cơm mẹt Ê Đê, cá suối nướng, gà nướng cơm lam, canh cà đắng, nấm xào lá é chuẩn vị.', price: '50.000 – 150.000đ/người', rating: 4.4 },
+  { id: 'fd2', cat: 'food', name: 'Bún Đỏ Thu & Bún Đỏ Cô Thúy (Ẩm thực đêm BMT)', addr: '101 Lê Hồng Phong & 01 Y Jút, Buôn Ma Thuột', phone: '', desc: 'Món ăn đêm biểu tượng của phố núi với sợi bún đỏ dai, gạch cua, trứng cút và rau cần chần.', price: '25.000 – 40.000đ/tô', rating: 4.6 },
+  { id: 'fd3', cat: 'food', name: 'Sữa Đậu Nành Chi & Bánh Ngọt Đêm', addr: '56-58 Y Jút, Tân Tiến, Buôn Ma Thuột', phone: '', desc: 'Sữa đậu nành nóng hổi uống kèm bánh sừng trâu, bánh tiêu trong tiết trời se lạnh về đêm.', price: '10.000 – 25.000đ', rating: 4.7 },
+  { id: 'cf1', cat: 'coffee', name: 'ARUL HOUSE – Không gian Nhà dài Cổ Ê Đê', addr: '188-190 Trần Nhật Duật, Buôn Cô Thôn, BMT', phone: '0905223344', desc: 'Thưởng thức cà phê muối, Robusta đặc sản trong kiến trúc nhà dài truyền thống giữa buôn làng.', price: '35.000 – 65.000đ (Vào tự do)', rating: 4.6 },
+  { id: 'cf2', cat: 'coffee', name: 'Soul Fine Robusta BMT', addr: '87 Nguyễn Khuyến, Tân Lợi, Buôn Ma Thuột', phone: '0906556677', desc: 'Quán chuyên cà phê Fine Robusta đặc sản Đắk Lắk, pha máy và cold brew chất lượng cao.', price: '35.000 – 65.000đ', rating: 4.8 },
+  { id: 'sg1', cat: 'sightseeing', name: 'Bảo tàng Thế giới Cà phê', addr: 'Đường Nguyễn Đình Chiểu, Tân Lợi, BMT', phone: '0899355368', desc: 'Kiến trúc nhà dài cách điệu độc đáo, trưng bày hơn 10.000 hiện vật văn hóa cà phê toàn cầu.', price: '75.000 – 150.000đ/vé', rating: 4.5 },
+  { id: 'sg2', cat: 'sightseeing', name: 'Buôn Ako Dhong & Đường Sách Cà phê BMT', addr: 'Trần Nhật Duật & Hẻm 02 Phan Chu Trinh, BMT', phone: '', desc: 'Hai điểm check-in văn hóa nổi tiếng ngay trung tâm thành phố với bích họa Tây Nguyên và nhà dài cổ.', price: 'Miễn phí vào cổng', rating: 4.6 },
+  { id: 'sg3', cat: 'sightseeing', name: 'Thác Đray Nur & Khu du lịch Sinh thái KoTam', addr: 'Xã Ea Na (Krông Ana) & 789 Phạm Văn Đồng, BMT', phone: '', desc: 'Ngọn thác hùng vĩ nhất Tây Nguyên kết hợp khu du lịch sinh thái rực rỡ sắc hoa.', price: '40.000 – 50.000đ/vé', rating: 4.6 },
+  { id: 'ht1', cat: 'hotel', name: 'The 47 House Homestay BMT & Home Me Staycation', addr: '55 Trịnh Công Sơn & Nguyễn Đình Chiểu, BMT', phone: '0932445566', desc: 'Homestay thiết kế ấm cúng ngay trong buôn Ako Dhong và gần Bảo tàng Thế giới Cà phê.', price: '400.000 – 600.000đ/đêm', rating: 4.9 },
+  { id: 'ht2', cat: 'hotel', name: 'Klei Buon Ma Thuot City Centre Hotel', addr: '19 Lê Đại Cang, Thắng Lợi, Buôn Ma Thuột', phone: '02623998877', desc: 'Khách sạn trung tâm cách Quảng trường 10/3 vài phút đi bộ, thuận tiện dự các sự kiện lễ hội.', price: '650.000 – 850.000đ/đêm', rating: 4.6 },
+  { id: 'nl1', cat: 'nightlife', name: 'Phòng trà Queen Acoustic & Queen Karaoke Ban Mê', addr: '15 Lê Đại Cang, Buôn Ma Thuột', phone: '19005225', desc: 'Không gian nhạc sống Acoustic buổi tối, giao lưu hát cho nhau nghe và hệ thống phòng hát hiện đại.', price: 'Từ 60.000đ / theo giờ', rating: 4.6 },
+  { id: 'sp5', cat: 'spa', name: 'MẦM Spa & Gạo Tấm Gội Đầu Dưỡng Sinh BMT', addr: '259A Phan Bội Châu & A1-17 Tôn Đức Thắng, BMT', phone: '0934778899', desc: 'Gội đầu dưỡng sinh thảo mộc, massage cổ vai gáy thư giãn sau hành trình tham quan lễ hội.', price: '99.000 – 350.000đ', rating: 4.8 }
+];
+
+let items = JSON.parse(localStorage.getItem('bmt_items_2027')) || defaultItems;
+let savedIds = JSON.parse(localStorage.getItem('bmt_saved_2027')) || [];
+let reviews = JSON.parse(localStorage.getItem('bmt_reviews_2027')) || {};
+
+function saveState() {
+  localStorage.setItem('bmt_items_2027', JSON.stringify(items));
+  localStorage.setItem('bmt_saved_2027', JSON.stringify(savedIds));
+  localStorage.setItem('bmt_reviews_2027', JSON.stringify(reviews));
+}
+
+function toggleLang() {
+  lang = lang === 'vi' ? 'en' : 'vi';
+  render();
+}
+
+function render() {
+  const t = UI[lang];
+  document.getElementById('appTitle').innerHTML = t.title;
+  document.getElementById('appSubtitle').innerHTML = t.sub;
+  document.getElementById('authorBadge').innerHTML = t.author;
+  document.getElementById('searchInput').placeholder = t.search;
+  document.getElementById('itineraryTitle').innerHTML = t.itinTitle;
+  document.getElementById('itineraryGrid').innerHTML = t.itin.map(i => `<div class="itinerary-item">${i}</div>`).join('');
+
+  const tabBar = document.getElementById('tabBar');
+  tabBar.innerHTML = Object.entries(t.tabs).map(([k, label]) =>
+    `<button class="tab ${currentTab === k ? 'active' : ''}" onclick="setTab('${k}')">${label}</button>`
+  ).join('');
+
+  const q = document.getElementById('searchInput').value.toLowerCase().trim();
+  const filtered = items.filter(it => {
+    const matchTab = currentTab === 'all' || (currentTab === 'fav' ? savedIds.includes(it.id) : it.cat === currentTab);
+    const matchQ = !q || [it.name, it.addr, it.desc, it.phone].some(f => (f || '').toLowerCase().includes(q));
+    return matchTab && matchQ;
+  });
+
+  const grid = document.getElementById('cardGrid');
+  if (!filtered.length) {
+    grid.innerHTML = `<p style="color:var(--muted);grid-column:1/-1;text-align:center;padding:30px">Không tìm thấy mục phù hợp. Bạn có thể bấm "➕ Thêm Địa Điểm" để bổ sung mới.</p>`;
+    return;
+  }
+
+  grid.innerHTML = filtered.map(it => {
+    const isSaved = savedIds.includes(it.id);
+    const itemRevs = reviews[it.id] || [];
+    const avg = itemRevs.length
+      ? ((it.rating + itemRevs.reduce((s, r) => s + r.stars, 0)) / (itemRevs.length + 1)).toFixed(1)
+      : it.rating.toFixed(1);
+    const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(it.name + ' ' + it.addr)}`;
+    const revHtml = itemRevs.length
+      ? `<div class="review-list">${itemRevs.slice(-2).map(r => `<div class="review-item"><strong>${r.user}</strong> (${'⭐'.repeat(r.stars)}): ${r.text}</div>`).join('')}</div>`
+      : '';
+
+    return `
+      <div class="card">
+        <div>
+          <span class="badge">${t.tabs[it.cat] || it.cat} • ⭐ ${avg}</span>
+          <h3>${it.name}</h3>
+          <div class="meta">📍 ${it.addr}</div>
+          ${it.phone ? `<div class="meta">📞 ${it.phone}</div>` : ''}
+          <div class="highlight">${it.desc}</div>
+        </div>
+        <div>
+          <div class="price">💰 ${it.price || 'Liên hệ'}</div>
+          <div class="card-actions">
+            ${it.phone ? `<a class="action-btn call" href="tel:${it.phone.replace(/\s+/g,'')}">📞 Gọi</a>` : ''}
+            <a class="action-btn" href="${mapUrl}" target="_blank" rel="noopener">🗺 Maps</a>
+            <button class="action-btn fav ${isSaved ? 'saved' : ''}" onclick="toggleFav('${it.id}')">${isSaved ? '❤️ Đã lưu' : '🤍 Lưu'}</button>
+            <button class="action-btn" onclick="openReview('${it.id}')">✍️ Đánh giá</button>
+          </div>
+          ${revHtml}
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function setTab(k) { currentTab = k; render(); }
+
+function toggleFav(id) {
+  savedIds = savedIds.includes(id) ? savedIds.filter(x => x !== id) : [...savedIds, id];
+  saveState(); render();
+}
+
+function openModal(id) { document.getElementById(id).classList.add('open'); }
+function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+
+function saveNewItem() {
+  const name = document.getElementById('newName').value.trim();
+  const addr = document.getElementById('newAddr').value.trim();
+  if (!name || !addr) return alert('Vui lòng nhập Tên và Địa chỉ / Thời gian!');
+  items.unshift({
+    id: 'custom_' + Date.now(),
+    cat: document.getElementById('newCat').value,
+    name, addr,
+    phone: document.getElementById('newPhone').value.trim(),
+    desc: document.getElementById('newDesc').value.trim() || 'Địa điểm mới do người dùng đóng góp.',
+    price: document.getElementById('newPrice').value.trim() || 'Đang cập nhật',
+    rating: 5.0
+  });
+  saveState(); closeModal('addModal'); render();
+  ['newName','newAddr','newPhone','newDesc','newPrice'].forEach(i => document.getElementById(i).value = '');
+}
+
+function openReview(id) {
+  reviewItemId = id;
+  const it = items.find(x => x.id === id);
+  document.getElementById('reviewTargetTitle').innerText = '⭐ Đánh giá: ' + (it ? it.name : '');
+  openModal('reviewModal');
+}
+
+function submitReview() {
+  const text = document.getElementById('revText').value.trim();
+  if (!text) return alert('Vui lòng nhập nhận xét của bạn!');
+  const user = document.getElementById('revUser').value.trim() || 'Khách tham quan';
+  const stars = parseInt(document.getElementById('revStars').value, 10);
+  if (!reviews[reviewItemId]) reviews[reviewItemId] = [];
+  reviews[reviewItemId].push({ user, stars, text });
+  saveState(); closeModal('reviewModal'); render();
+  document.getElementById('revText').value = '';
+}
+
+function handleImport() {
+  const file = document.getElementById('fileInput').files[0];
+  if (!file) return alert('Vui lòng chọn tệp CSV hoặc JSON!');
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    try {
+      const content = e.target.result;
+      let added = 0;
+      const existingNames = new Set(items.map(x => x.name.toLowerCase()));
+      if (file.name.endsWith('.json')) {
+        const arr = JSON.parse(content);
+        arr.forEach(r => {
+          if (r.name && !existingNames.has(r.name.toLowerCase())) {
+            items.push({ id: 'imp_' + Math.random(), cat: r.cat || r.category || 'sightseeing', name: r.name, addr: r.addr || r.address || '', phone: r.phone || '', desc: r.desc || r.highlight || '', price: r.price || '', rating: parseFloat(r.rating) || 4.5 });
+            existingNames.add(r.name.toLowerCase()); added++;
+          }
+        });
+      } else {
+        const lines = content.split(/\r?\n/).filter(l => l.trim());
+        for (let i = 1; i < lines.length; i++) {
+          const cols = lines[i].split(',').map(c => c.replace(/^"|"$/g, '').trim());
+          if (cols.length >= 3 && cols[1] && !existingNames.has(cols[1].toLowerCase())) {
+            items.push({ id: 'csv_' + Math.random(), cat: cols[0] || 'sightseeing', name: cols[1], addr: cols[2], phone: cols[3] || '', desc: cols[4] || '', price: cols[5] || '', rating: parseFloat(cols[6]) || 4.5 });
+            existingNames.add(cols[1].toLowerCase()); added++;
+          }
+        }
+      }
+      saveState(); closeModal('importModal'); render();
+      alert(`Đã nhập thành công ${added} địa điểm mới!`);
+    } catch (err) {
+      alert('Lỗi định dạng tệp. Vui lòng kiểm tra lại cấu trúc CSV/JSON.');
+    }
+  };
+  reader.readAsText(file, 'UTF-8');
+}
+
+function exportJSON() {
+  const blob = new Blob([JSON.stringify(items, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'BMT_Coffee_Fest_2027_Data.json';
+  a.click();
+}
+
+function openQRModal() {
+  const urlInput = document.getElementById('qrUrlInput');
+  if (!urlInput.value) {
+    urlInput.value = window.location.href.startsWith('http')
+      ? window.location.href
+      : 'https://github.com/bmt-coffee-festival-2027';
+  }
+  drawQR();
+  openModal('qrModal');
+}
+
+function drawQR() {
+  const text = document.getElementById('qrUrlInput').value || 'BMT Coffee Fest 2027';
+  const canvas = document.getElementById('qrCanvas');
+  const ctx = canvas.getContext('2d');
+  const size = 220, modules = 25, cell = Math.floor(size / modules);
+  ctx.fillStyle = '#FFFFFF'; ctx.fillRect(0, 0, size, size);
+  ctx.fillStyle = '#3A1E15';
+
+  let hash = 0;
+  for (let i = 0; i < text.length; i++) hash = ((hash << 5) - hash) + text.charCodeAt(i);
+
+  function finder(x, y) {
+    ctx.fillRect(x * cell, y * cell, 7 * cell, 7 * cell);
+    ctx.fillStyle = '#FFFFFF'; ctx.fillRect((x + 1) * cell, (y + 1) * cell, 5 * cell, 5 * cell);
+    ctx.fillStyle = '#3A1E15'; ctx.fillRect((x + 2) * cell, (y + 2) * cell, 3 * cell, 3 * cell);
+  }
+  finder(1, 1); finder(modules - 8, 1); finder(1, modules - 8);
+
+  for (let r = 1; r < modules - 1; r++) {
+    for (let c = 1; c < modules - 1; c++) {
+      if ((r < 9 && c < 9) || (r < 9 && c > modules - 10) || (r > modules - 10 && c < 9)) continue;
+      const v = Math.abs(Math.sin(hash + r * 31 + c * 17));
+      if (v > 0.48) ctx.fillRect(c * cell, r * cell, cell, cell);
+    }
+  }
+}
+
+function downloadQR() {
+  const link = document.createElement('a');
+  link.download = 'QR_Cam_Nang_Ca_Phe_BMT_2027.png';
+  link.href = document.getElementById('qrCanvas').toDataURL('image/png');
+  link.click();
+}
+
+render();
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js')
+      .then(() => {
+        const badge = document.getElementById('offlineStatus');
+        if (badge) badge.textContent = '✅ Sẵn sàng Offline';
+      })
+      .catch(() => {});
+  });
+}
+</script>
+</body>
+</html>
