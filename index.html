@@ -135,7 +135,7 @@
   .form-group input, .form-group select, .form-group textarea {
     width: 100%; padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px; font-size: 0.9rem;
   }
-  .qr-box { text-align: center; padding: 12px; background: #FAF7F5; border-radius: 10px; margin: 10px 0; }
+  .qr-box { text-align: center; padding: 14px; background: #FAF7F5; border-radius: 10px; margin: 10px 0; }
   footer {
     text-align: center; padding: 20px 16px; margin-top: 30px; border-top: 1px solid var(--border);
     font-size: 0.85rem; color: var(--muted);
@@ -186,17 +186,18 @@
 <div class="modal" id="qrModal">
   <div class="modal-content">
     <h3 id="qrModalTitle">📱 Quét Mã QR Để Mở & Tải Cẩm Nang</h3>
-    <p style="font-size:0.86rem;color:var(--muted)" id="qrDesc">Quét mã QR bằng camera điện thoại để truy cập hoặc chia sẻ liên kết ứng dụng cẩm nang Lễ hội Cà phê BMT 2027.</p>
+    <p style="font-size:0.86rem;color:var(--muted)" id="qrDesc">Quét mã QR bằng camera điện thoại hoặc Zalo để mở ngay cẩm nang Lễ hội Cà phê BMT 2027.</p>
     <div class="form-group" style="margin-top:10px">
       <label id="qrUrlLabel">Liên kết trang web GitHub Pages / Chia sẻ:</label>
-      <input type="text" id="qrUrlInput" oninput="drawQR()">
+      <input type="text" id="qrUrlInput" value="https://huenam-max.github.io/bmt-coffee-festival-2027/" oninput="updateQRImage()">
     </div>
     <div class="qr-box">
-      <canvas id="qrCanvas" width="220" height="220" style="border:1px solid #DDD;border-radius:8px;background:#FFF"></canvas>
-      <p style="font-size:0.78rem;color:var(--muted);margin-top:6px">Tác giả: Phan Đức Huế Nam</p>
+      <img id="qrImg" src="./qr-code.png" alt="QR Code BMT Coffee Fest 2027" width="240" height="240" style="border:1px solid #DDD;border-radius:10px;background:#FFF;padding:6px">
+      <p style="font-size:0.8rem;color:var(--muted);margin-top:8px">Tác giả: <strong>Phan Đức Huế Nam</strong></p>
     </div>
-    <div style="display:flex;gap:8px;justify-content:flex-end">
-      <button class="btn btn-primary" onclick="downloadQR()">⬇ Tải Ảnh QR</button>
+    <div style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap">
+      <button class="btn" onclick="copyShareLink()">📋 Sao chép Link</button>
+      <a class="btn btn-primary" id="downloadQrLink" href="./qr-code.png" download="QR_Cam_Nang_Ca_Phe_BMT_2027.png" style="text-decoration:none">⬇ Tải Ảnh QR</a>
       <button class="btn" onclick="closeModal('qrModal')">Đóng</button>
     </div>
   </div>
@@ -275,6 +276,8 @@
 let lang = 'vi';
 let currentTab = 'all';
 let reviewItemId = null;
+
+const DEFAULT_URL = 'https://huenam-max.github.io/bmt-coffee-festival-2027/';
 
 const UI = {
   vi: {
@@ -516,47 +519,28 @@ function exportJSON() {
 
 function openQRModal() {
   const urlInput = document.getElementById('qrUrlInput');
-  if (!urlInput.value) {
-    urlInput.value = window.location.href.startsWith('http')
-      ? window.location.href
-      : 'https://github.com/bmt-coffee-festival-2027';
-  }
-  drawQR();
+  urlInput.value = window.location.href.startsWith('http') ? window.location.href : DEFAULT_URL;
+  updateQRImage();
   openModal('qrModal');
 }
 
-function drawQR() {
-  const text = document.getElementById('qrUrlInput').value || 'BMT Coffee Fest 2027';
-  const canvas = document.getElementById('qrCanvas');
-  const ctx = canvas.getContext('2d');
-  const size = 220, modules = 25, cell = Math.floor(size / modules);
-  ctx.fillStyle = '#FFFFFF'; ctx.fillRect(0, 0, size, size);
-  ctx.fillStyle = '#3A1E15';
-
-  let hash = 0;
-  for (let i = 0; i < text.length; i++) hash = ((hash << 5) - hash) + text.charCodeAt(i);
-
-  function finder(x, y) {
-    ctx.fillRect(x * cell, y * cell, 7 * cell, 7 * cell);
-    ctx.fillStyle = '#FFFFFF'; ctx.fillRect((x + 1) * cell, (y + 1) * cell, 5 * cell, 5 * cell);
-    ctx.fillStyle = '#3A1E15'; ctx.fillRect((x + 2) * cell, (y + 2) * cell, 3 * cell, 3 * cell);
-  }
-  finder(1, 1); finder(modules - 8, 1); finder(1, modules - 8);
-
-  for (let r = 1; r < modules - 1; r++) {
-    for (let c = 1; c < modules - 1; c++) {
-      if ((r < 9 && c < 9) || (r < 9 && c > modules - 10) || (r > modules - 10 && c < 9)) continue;
-      const v = Math.abs(Math.sin(hash + r * 31 + c * 17));
-      if (v > 0.48) ctx.fillRect(c * cell, r * cell, cell, cell);
-    }
+function updateQRImage() {
+  const val = (document.getElementById('qrUrlInput').value || DEFAULT_URL).trim();
+  const img = document.getElementById('qrImg');
+  const dl = document.getElementById('downloadQrLink');
+  if (val === DEFAULT_URL || val === DEFAULT_URL.replace(/\/$/, '')) {
+    img.src = './qr-code.png';
+    dl.href = './qr-code.png';
+  } else {
+    const apiUrl = 'https://api.qrserver.com/v1/create-qr-code/?size=300x300&color=000000&bgcolor=FFFFFF&data=' + encodeURIComponent(val);
+    img.src = apiUrl;
+    dl.href = apiUrl;
   }
 }
 
-function downloadQR() {
-  const link = document.createElement('a');
-  link.download = 'QR_Cam_Nang_Ca_Phe_BMT_2027.png';
-  link.href = document.getElementById('qrCanvas').toDataURL('image/png');
-  link.click();
+function copyShareLink() {
+  const val = document.getElementById('qrUrlInput').value || DEFAULT_URL;
+  navigator.clipboard.writeText(val).then(() => alert('Đã sao chép liên kết: ' + val));
 }
 
 render();
